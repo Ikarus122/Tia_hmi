@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V20" />
+  <DocumentInfo>
+    <Created>2026-06-01T13:30:23.8404011Z</Created>
+    <ExportSetting>WithDefaults</ExportSetting>
+    <InstalledProducts>
+      <Product>
+        <DisplayName>Totally Integrated Automation Portal</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>TIA Portal Openness</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>TIA Portal Version Control Interface</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>SINAMICS Startdrive Advanced</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>SINAMICS Startdrive G130, G150, S120, S150, SINAMICS MV, G220, S200, S210</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>SINAMICS Startdrive G110M, G120, G120C, G120D, G120P, G115D</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>STEP 7 Professional</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>STEP 7 Safety</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>WinCC Basic/Comfort/Advanced</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </Product>
+      <Product>
+        <DisplayName>WinCC Professional</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </Product>
+      <Product>
+        <DisplayName>WinCC Unified</DisplayName>
+        <DisplayVersion>V20</DisplayVersion>
+      </Product>
+    </InstalledProducts>
+  </DocumentInfo>
+  <Hmi.TextGraphicList.GraphicList ID="0">
+    <AttributeList>
+      <ListRange>Decimal</ListRange>
+      <Mode>Simple</Mode>
+      <Name>LST_Libr_Mode</Name>
+    </AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment">
+        <ObjectList>
+          <MultilingualTextItem ID="2" CompositionName="Items">
+            <AttributeList>
+              <Culture>de-DE</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+          <MultilingualTextItem ID="3" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-GB</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+          <MultilingualTextItem ID="4" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+          <MultilingualTextItem ID="5" CompositionName="Items">
+            <AttributeList>
+              <Culture>es-ES</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+          <MultilingualTextItem ID="6" CompositionName="Items">
+            <AttributeList>
+              <Culture>fr-FR</Culture>
+              <Text />
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+      <Hmi.TextGraphicList.GraphicListEntry ID="7" CompositionName="Entries">
+        <AttributeList>
+          <DefaultEntry>false</DefaultEntry>
+          <EntryType>SingleValue</EntryType>
+          <FlashingEnabled>false</FlashingEnabled>
+          <FlashingRate>Slow</FlashingRate>
+          <FlashTransparentColor>0, 0, 0</FlashTransparentColor>
+          <From>2</From>
+          <To>2</To>
+          <TransparentColor>0, 0, 0</TransparentColor>
+          <UseFlashTransparentColor>false</UseFlashTransparentColor>
+          <UseTransparentColor>false</UseTransparentColor>
+        </AttributeList>
+        <LinkList>
+          <Picture TargetID="@OpenLink">
+            <Name>BM12_Libr_ModeAutoNo</Name>
+          </Picture>
+        </LinkList>
+      </Hmi.TextGraphicList.GraphicListEntry>
+      <Hmi.TextGraphicList.GraphicListEntry ID="9" CompositionName="Entries">
+        <AttributeList>
+          <DefaultEntry>false</DefaultEntry>
+          <EntryType>SingleValue</EntryType>
+          <FlashingEnabled>false</FlashingEnabled>
+          <FlashingRate>Slow</FlashingRate>
+          <FlashTransparentColor>0, 0, 0</FlashTransparentColor>
+          <From>3</From>
+          <To>3</To>
+          <TransparentColor>0, 0, 0</TransparentColor>
+          <UseFlashTransparentColor>false</UseFlashTransparentColor>
+          <UseTransparentColor>false</UseTransparentColor>
+        </AttributeList>
+        <LinkList>
+          <Picture TargetID="@OpenLink">
+            <Name>BM12_Libr_ModeManual</Name>
+          </Picture>
+        </LinkList>
+      </Hmi.TextGraphicList.GraphicListEntry>
+      <Hmi.TextGraphicList.GraphicListEntry ID="B" CompositionName="Entries">
+        <AttributeList>
+          <DefaultEntry>false</DefaultEntry>
+          <EntryType>SingleValue</EntryType>
+          <FlashingEnabled>false</FlashingEnabled>
+          <FlashingRate>Slow</FlashingRate>
+          <FlashTransparentColor>0, 0, 0</FlashTransparentColor>
+          <From>1</From>
+          <To>1</To>
+          <TransparentColor>0, 0, 0</TransparentColor>
+          <UseFlashTransparentColor>false</UseFlashTransparentColor>
+          <UseTransparentColor>false</UseTransparentColor>
+        </AttributeList>
+        <LinkList>
+          <Picture TargetID="@OpenLink">
+            <Name>BM12_Libr_ModeAutoYes</Name>
+          </Picture>
+        </LinkList>
+      </Hmi.TextGraphicList.GraphicListEntry>
+    </ObjectList>
+  </Hmi.TextGraphicList.GraphicList>
+</Document>
